@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Orders": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:5001",
+      "launchBrowser": true,
+      "launchUrl": "swagger"
+    }
+  }
+}
