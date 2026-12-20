@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../OrdersService.UseCases/OrdersService.UseCases.csproj" />
+    <ProjectReference Include="../../Shared/VyshMarket.Infrastructure/VyshMarket.Infrastructure.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.11" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
